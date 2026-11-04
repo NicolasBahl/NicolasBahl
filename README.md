@@ -3,7 +3,7 @@
 
 
 - ⚡️ Currently working at Michiru, mainly as a web developer on various projects.
-- 🥨 I'm currently based in Kumamoto, Japan.
+- 🐻 I'm currently based in Kumamoto, Japan.
 
 
 ## 🛠️ Tech Stack
