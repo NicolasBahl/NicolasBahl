@@ -2,7 +2,7 @@
 
 
 
-- ⚡️ Currently working at Michiru, mainly as a web developer on various projects.
+- ⚡️ Currently working, mainly as a web developer and mobile developer on various projects.
 - 🐻 I'm currently based in Kumamoto, Japan.
 
 
