@@ -1,7 +1,7 @@
 ### Hi there, I'm Nicolas 👋
 
 - ⚡️ **Web & Mobile Developer** building modern applications across various projects.
-- 🐻 Currently based in **Kumamoto, Japan**.
+- 🐻 Currently based in Kumamoto, Japan.
 - 🌱 Always exploring new tech stacks and clean architectures.
 
 
